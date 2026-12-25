@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "AUGUTUS",
+    "slug": "augutus-th03",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.duyanh.augutus"
+    },
+    "android": {
+      "package": "com.duyanh.augutus"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+export const C = {
+  bg: '#101010',
+  card: '#1C1C1C',
+  card2: '#24211C',
+  gold: '#D4B77D',
+  goldLight: '#F3DEAC',
+  goldDark: '#59421E',
+  border: '#443721',
+  text: '#FFF5DF',
+  muted: '#A99470',
+  gray: '#A3A3A3',
+  green: '#86C9A1',
+  red: '#E99A90',
+  white: '#FFFFFF',
+};
